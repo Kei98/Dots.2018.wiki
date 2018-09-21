@@ -1,0 +1,1 @@
+![Diagrama de componentes](https://lh6.googleusercontent.com/QFTgTook8h6qYJvS_4_hMc6wzBB98LG8prIqW6LF2XPee1is_Ru3F11b-ym7_V16IBBhUngd0wn3Z42HUxZPPcZBljYZp2bOZkmdiLGH)

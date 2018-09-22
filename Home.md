@@ -1,5 +1,5 @@
 
-Instituto Tecnologico De Costa Rica
+Instituto Tecnológico De Costa Rica
  
  
 
@@ -8,11 +8,14 @@ Proyecto #1
  
 
 
- 
-Profesor:                                                                              Estudiante - carnet:
-Isaac Ramírez Herrera                   	                             Keisy Chaves Cubero - 2017191433 
-					                                     Jose Ignacio Masis - 2018132727
-						                             Steven Badilla Soto - 2018183391
+Profesor: 
+Isaac Ramírez Herrera
+
+
+Estudiante - carnet:
+* Keisy Chaves Cubero - 2017191433 
+* Jose Ignacio Masis - 2018132727
+* Steven Badilla Soto - 2018183391
      
 
 

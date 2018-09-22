@@ -1,4 +1,4 @@
-➔ Planificación y administración del proyecto
+**➔ Planificación y administración del proyecto**
 
 ◆ Lista de features e historias de usuario
 
@@ -19,16 +19,16 @@
 
 ◆ Plan de iteraciones
 El siguiente orden es el que se considera óptimo para la realización del código, asimismo se asigna un tiempo estimado:
-Crear pantalla Principal: se prevé que se necesitará 1 hora.
-Encolar: se estima que serán necesarias unas 2 horas.
-Escribir JSON: se calcula que se emplearán unas 3 horas.
-Enviar Información: tomará 1 hora.
-Recibir Información: tomará 1 hora.
-Leer JSON:se prevé que se necesitarán unas 4  horas.
-Crear Malla: se estima que será necesaria 1 hora.
-Hacer Segmento: se calcula que se empleará 1 hora.
-Actualizar malla: tomará unas 3 horas.
-Cambiar color: se estima que serán necesarios sólo unos minutos.
-Bloquear Figura: se prevé que se necesitarán unas 3 horas.
-Contar Puntos: se calcula que se emplearán unas 3 horas.
-Finalizar Juego: tomará unas 2 horas.
+* Crear pantalla Principal: se prevé que se necesitará 1 hora.
+* Encolar: se estima que serán necesarias unas 2 horas.
+* Escribir JSON: se calcula que se emplearán unas 3 horas.
+* Enviar Información: tomará 1 hora.
+* Recibir Información: tomará 1 hora.
+* Leer JSON:se prevé que se necesitarán unas 4  horas.
+* Crear Malla: se estima que será necesaria 1 hora.
+* Hacer Segmento: se calcula que se empleará 1 hora.
+* Actualizar malla: tomará unas 3 horas.
+* Cambiar color: se estima que serán necesarios sólo unos minutos.
+* Bloquear Figura: se prevé que se necesitarán unas 3 horas.
+* Contar Puntos: se calcula que se emplearán unas 3 horas.
+* Finalizar Juego: tomará unas 2 horas.
